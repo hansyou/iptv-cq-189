@@ -1,0 +1,219 @@
+#EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e1.xml.gz"
+#EXTINF:-1,tvg-id="CCTV1" tvg-name="CCTV1综合高清" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/CCTV1.png" group-title="央视",CCTV1综合高清
+http://10.0.0.1:11111/rtp/235.254.198.51:1480
+#EXTINF:-1,tvg-id="CCTV2" tvg-name="CCTV2财经高清" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/CCTV2.png" group-title="央视",CCTV2财经高清
+http://10.0.0.1:11111/rtp/235.254.198.52:1484
+#EXTINF:-1,tvg-id="CCTV3" tvg-name="CCTV3综艺高清" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/CCTV3.png" group-title="央视",CCTV3综艺高清
+http://10.0.0.1:11111/rtp/235.254.198.53:1488
+#EXTINF:-1,tvg-id="CCTV4" tvg-name="CCTV4中文国际高清" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/CCTV4.png" group-title="央视",CCTV4中文国际高清
+http://10.0.0.1:11111/rtp/235.254.198.183:7980
+#EXTINF:-1,tvg-id="CCTV5" tvg-name="CCTV5体育高清" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/CCTV5.png" group-title="央视",CCTV5体育高清
+http://10.0.0.1:11111/rtp/235.254.198.54:1492
+#EXTINF:-1,tvg-id="CCTV5+" tvg-name="CCTV5体育赛事高清" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/CCTV5+.png" group-title="央视",CCTV5体育赛事高清
+http://10.0.0.1:11111/rtp/235.254.198.122:1764
+#EXTINF:-1,tvg-id="CCTV6" tvg-name="CCTV6电影高清" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/CCTV6.png" group-title="央视",CCTV6电影高清
+http://10.0.0.1:11111/rtp/235.254.198.55:1496
+#EXTINF:-1,tvg-id="CCTV7" tvg-name="CCTV7国防军事高清" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/CCTV7.png" group-title="央视",CCTV7国防军事高清
+http://10.0.0.1:11111/rtp/235.254.198.56:1500
+#EXTINF:-1,tvg-id="CCTV8" tvg-name="CCTV8电视剧高清" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/CCTV8.png" group-title="央视",CCTV8电视剧高清
+http://10.0.0.1:11111/rtp/235.254.198.57:1504
+#EXTINF:-1,tvg-id="CCTV9" tvg-name="CCTV9纪录高清" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/CCTV9.png" group-title="央视",CCTV9纪录高清
+http://10.0.0.1:11111/rtp/235.254.198.58:1508
+#EXTINF:-1,tvg-id="CCTV10" tvg-name="CCTV10科教高清" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/CCTV10.png" group-title="央视",CCTV10科教高清
+http://10.0.0.1:11111/rtp/235.254.198.59:1512
+#EXTINF:-1,tvg-id="CCTV11" tvg-name="CCTV11戏曲高清" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/CCTV11.png" group-title="央视",CCTV11戏曲高清
+http://10.0.0.1:11111/rtp/235.254.196.161:7980
+#EXTINF:-1,tvg-id="CCTV12" tvg-name="CCTV12社会与法高清" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/CCTV12.png" group-title="央视",CCTV12社会与法高清
+http://10.0.0.1:11111/rtp/235.254.198.60:1516
+#EXTINF:-1,tvg-id="CCTV13" tvg-name="CCTV13新闻高清" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/CCTV13.png" group-title="央视",CCTV13新闻高清
+http://10.0.0.1:11111/rtp/235.254.196.162:7980
+#EXTINF:-1,tvg-id="CCTV14" tvg-name="CCTV少儿高清" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/CCTV14.png" group-title="央视",CCTV少儿高清
+http://10.0.0.1:11111/rtp/235.254.198.61:1520
+#EXTINF:-1,tvg-id="CCTV15" tvg-name="CCTV15音乐高清" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/CCTV15.png" group-title="央视",CCTV15音乐高清
+http://10.0.0.1:11111/rtp/235.254.196.163:7980
+#EXTINF:-1,tvg-id="CCTV17" tvg-name="CCTV17农业农村高清" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/CCTV17.png" group-title="央视",CCTV17农业农村高清
+http://10.0.0.1:11111/rtp/235.254.198.130:7980
+#EXTINF:-1,tvg-id="CGTN" tvg-name="CGTN中国国际电视台" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/CGTN.png" group-title="央视",CGTN中国国际电视台
+http://10.0.0.1:11111/rtp/235.254.198.127:1784
+#EXTINF:-1,tvg-id="北京卫视" tvg-name="北京卫视4K" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/北京卫视.png" group-title="卫视",北京卫视4K
+http://10.0.0.1:11111/rtp/235.254.196.36:7980
+#EXTINF:-1,tvg-id="广东卫视" tvg-name="广东卫视4K" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/广东卫视.png" group-title="卫视",广东卫视4K
+http://10.0.0.1:11111/rtp/235.254.196.115:7980
+#EXTINF:-1,tvg-id="深圳卫视" tvg-name="深圳卫视4K" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/深圳卫视.png" group-title="卫视",深圳卫视4K
+http://10.0.0.1:11111/rtp/235.254.196.116:7980
+#EXTINF:-1,tvg-id="东方卫视" tvg-name="东方卫视4K" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/东方卫视.png" group-title="卫视",东方卫视4K
+http://10.0.0.1:11111/rtp/235.254.196.190:7980
+#EXTINF:-1,tvg-id="江苏卫视" tvg-name="江苏卫视4K" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/江苏卫视.png" group-title="卫视",江苏卫视4K
+http://10.0.0.1:11111/rtp/235.254.196.191:7980
+#EXTINF:-1,tvg-id="浙江卫视" tvg-name="浙江卫视4K" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/浙江卫视.png" group-title="卫视",浙江卫视4K
+http://10.0.0.1:11111/rtp/235.254.196.194:7980
+#EXTINF:-1,tvg-id="山东卫视" tvg-name="山东卫视4K" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/山东卫视.png" group-title="卫视",山东卫视4K
+http://10.0.0.1:11111/rtp/235.254.196.195:7980
+#EXTINF:-1,tvg-id="湖南卫视" tvg-name="湖南卫视4K" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/湖南卫视.png" group-title="卫视",湖南卫视4K
+http://10.0.0.1:11111/rtp/235.254.196.196:7980
+#EXTINF:-1,tvg-id="四川卫视" tvg-name="四川卫视4K" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/四川卫视.png" group-title="卫视",四川卫视4K
+http://10.0.0.1:11111/rtp/235.254.196.197:7980
+#EXTINF:-1,tvg-id="天津卫视" tvg-name="天津卫视高清" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/天津卫视.png" group-title="卫视",天津卫视高清
+http://10.0.0.1:11111/rtp/235.254.198.67:1544
+#EXTINF:-1,tvg-id="贵州卫视" tvg-name="贵州卫视高清" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/贵州卫视.png" group-title="卫视",贵州卫视高清
+http://10.0.0.1:11111/rtp/235.254.198.185:7980
+#EXTINF:-1,tvg-id="云南卫视" tvg-name="云南卫视高清" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/云南卫视.png" group-title="卫视",云南卫视高清
+http://10.0.0.1:11111/rtp/235.254.196.177:7980
+#EXTINF:-1,tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/广西卫视.png" group-title="卫视",广西卫视
+http://10.0.0.1:11111/rtp/235.254.198.38:1428
+#EXTINF:-1,tvg-id="黑龙江卫视" tvg-name="黑龙江卫视高清" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/黑龙江卫视.png" group-title="卫视",黑龙江卫视高清
+http://10.0.0.1:11111/rtp/235.254.198.70:1556
+#EXTINF:-1,tvg-id="安徽卫视" tvg-name="安徽卫视高清" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/安徽卫视.png" group-title="卫视",安徽卫视高清
+http://10.0.0.1:11111/rtp/235.254.198.65:1536
+#EXTINF:-1,tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/山西卫视.png" group-title="卫视",山西卫视
+http://10.0.0.1:11111/rtp/235.254.198.41:1440
+#EXTINF:-1,tvg-id="江西卫视" tvg-name="江西卫视高清" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/江西卫视.png" group-title="卫视",江西卫视高清
+http://10.0.0.1:11111/rtp/235.254.198.190:7980
+#EXTINF:-1,tvg-id="湖北卫视" tvg-name="湖北卫视高清" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/湖北卫视.png" group-title="卫视",湖北卫视高清
+http://10.0.0.1:11111/rtp/235.254.198.72:1564
+#EXTINF:-1,tvg-id="旅游卫视" tvg-name="海南卫视HD" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/旅游卫视.png" group-title="卫视",海南卫视HD
+http://10.0.0.1:11111/rtp/235.254.198.176:7980
+#EXTINF:-1,tvg-id="陕西卫视" tvg-name="陕西卫视" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/陕西卫视.png" group-title="卫视",陕西卫视
+http://10.0.0.1:11111/rtp/235.254.198.40:1436
+#EXTINF:-1,tvg-id="东南卫视" tvg-name="东南卫视高清" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/东南卫视.png" group-title="卫视",东南卫视高清
+http://10.0.0.1:11111/rtp/235.254.198.129:7980
+#EXTINF:-1,tvg-id="吉林卫视" tvg-name="吉林卫视" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/吉林卫视.png" group-title="卫视",吉林卫视
+http://10.0.0.1:11111/rtp/235.254.198.39:1432
+#EXTINF:-1,tvg-id="辽宁卫视" tvg-name="辽宁卫视高清" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/辽宁卫视.png" group-title="卫视",辽宁卫视高清
+http://10.0.0.1:11111/rtp/235.254.198.68:1548
+#EXTINF:-1,tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/内蒙古卫视.png" group-title="卫视",内蒙古卫视
+http://10.0.0.1:11111/rtp/235.254.198.42:1444
+#EXTINF:-1,tvg-id="河南卫视" tvg-name="河南卫视高清" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/河南卫视.png" group-title="卫视",河南卫视高清
+http://10.0.0.1:11111/rtp/235.254.198.135:7980
+#EXTINF:-1,tvg-id="河北卫视" tvg-name="河北卫视高清" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/河北卫视.png" group-title="卫视",河北卫视高清
+http://10.0.0.1:11111/rtp/235.254.198.184:7980
+#EXTINF:-1,tvg-id="宁夏卫视" tvg-name="宁夏卫视高清" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/宁夏卫视.png" group-title="卫视",宁夏卫视高清
+http://10.0.0.1:11111/rtp/235.254.196.38:7980
+#EXTINF:-1,tvg-id="甘肃卫视" tvg-name="甘肃卫视高清" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/甘肃卫视.png" group-title="卫视",甘肃卫视高清
+http://10.0.0.1:11111/rtp/235.254.196.176:7980
+#EXTINF:-1,tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/青海卫视.png" group-title="卫视",青海卫视
+http://10.0.0.1:11111/rtp/235.254.198.43:1448
+#EXTINF:-1,tvg-id="新疆卫视" tvg-name="新疆卫视高清" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/新疆卫视.png" group-title="卫视",新疆卫视高清
+http://10.0.0.1:11111/rtp/235.254.196.178:7980
+#EXTINF:-1,tvg-id="西藏卫视" tvg-name="西藏卫视高清" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/西藏卫视.png" group-title="卫视",西藏卫视高清
+http://10.0.0.1:11111/rtp/235.254.196.184:7980
+#EXTINF:-1,tvg-id="兵团卫视" tvg-name="新疆兵团卫视高清" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/兵团卫视.png" group-title="卫视",新疆兵团卫视高清
+http://10.0.0.1:11111/rtp/235.254.196.183:7980
+#EXTINF:-1,tvg-id="重庆卫视" tvg-name="重庆卫视高清" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/重庆卫视.png" group-title="卫视",重庆卫视高清
+http://10.0.0.1:11111/rtp/235.254.196.249:1268
+#EXTINF:-1,tvg-id="重庆新闻" tvg-name="CQTV新闻" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/重庆新闻.png" group-title="CQTV",CQTV新闻
+http://10.0.0.1:11111/rtp/235.254.196.208:1104
+#EXTINF:-1,tvg-id="重庆影视" tvg-name="CQTV影视剧" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/重庆影视.png" group-title="CQTV",CQTV影视剧
+http://10.0.0.1:11111/rtp/235.254.196.209:1108
+#EXTINF:-1,tvg-id="重庆社会与法" tvg-name="CQTV社会与法" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/重庆社会与法.png" group-title="CQTV",CQTV社会与法
+http://10.0.0.1:11111/rtp/235.254.196.210:1112
+#EXTINF:-1,tvg-id="重庆红岩文化" tvg-name="CQTV红岩文化" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/重庆红岩文化.png" group-title="CQTV",CQTV红岩文化
+http://10.0.0.1:11111/rtp/235.254.196.211:1116
+#EXTINF:-1,tvg-id="" tvg-name="CQTV娱乐" tvg-logo="" group-title="CQTV",CQTV娱乐
+http://10.0.0.1:11111/rtp/235.254.196.212:1120
+#EXTINF:-1,tvg-id="重庆新农村" tvg-name="CQTV新农村" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/重庆新农村.png" group-title="CQTV",CQTV新农村
+http://10.0.0.1:11111/rtp/235.254.196.213:1124
+#EXTINF:-1,tvg-id="重庆红叶" tvg-name="CQTV红叶" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/重庆红叶.png" group-title="CQTV",CQTV红叶
+http://10.0.0.1:11111/rtp/235.254.196.215:1132
+#EXTINF:-1,tvg-id="重庆少儿" tvg-name="CQTV少儿高清" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/重庆少儿.png" group-title="CQTV",CQTV少儿高清
+http://10.0.0.1:11111/rtp/235.254.198.166:7980
+#EXTINF:-1,tvg-id="汽摩" tvg-name="CQTV汽摩高清" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/汽摩.png" group-title="CQTV",CQTV汽摩高清
+http://10.0.0.1:11111/rtp/235.254.198.169:7980
+#EXTINF:-1,tvg-id="" tvg-name="CQTV移动高清" tvg-logo="" group-title="CQTV",CQTV移动高清
+http://10.0.0.1:11111/rtp/235.254.198.170:7980
+#EXTINF:-1,tvg-id="卡酷动画" tvg-name="卡酷少儿" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/卡酷动画.png" group-title="付费及其他",卡酷少儿
+http://10.0.0.1:11111/rtp/235.254.198.49:1472
+#EXTINF:-1,tvg-id="金鹰卡通" tvg-name="金鹰卡通" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/金鹰卡通.png" group-title="付费及其他",金鹰卡通
+http://10.0.0.1:11111/rtp/235.254.198.50:1476
+#EXTINF:-1,tvg-id="嘉佳卡通" tvg-name="嘉佳卡通" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/嘉佳卡通.png" group-title="付费及其他",嘉佳卡通
+http://10.0.0.1:11111/rtp/235.254.198.110:1716
+#EXTINF:-1,tvg-id="" tvg-name="中学生高清" tvg-logo="" group-title="付费及其他",中学生高清
+http://10.0.0.1:11111/rtp/235.254.196.226:7980
+#EXTINF:-1,tvg-id="中国交通频道" tvg-name="中国交通高清" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/中国交通频道.png" group-title="付费及其他",中国交通高清
+http://10.0.0.1:11111/rtp/235.254.196.145:7980
+#EXTINF:-1,tvg-id="中国教育2台" tvg-name="山东教育卫视高清" tvg-logo="http://10.0.0.111:3000/hansyou/iptv-cq-189/raw/branch/main/tv-logo/中国教育2台.png" group-title="付费及其他",山东教育卫视高清
+http://10.0.0.1:11111/rtp/235.254.196.114:7980
+#EXTINF:-1,tvg-id="快乐垂钓" tvg-name="快乐垂钓高清" tvg-logo="http://10.0.0.111:3000/hansyou/付费-cq-189/raw/branch/main/tv-logo/快乐垂钓.png" group-title="付费及其他",快乐垂钓高清
+http://10.0.0.1:11111/rtp/235.254.198.191:7980
+#EXTINF:-1,tvg-id="武术世界" tvg-name="武术世界高清" tvg-logo="http://10.0.0.111:3000/hansyou/付费-cq-189/raw/branch/main/tv-logo/武术世界.png" group-title="付费及其他",武术世界高清
+http://10.0.0.1:11111/rtp/235.254.198.107:7980
+#EXTINF:-1,tvg-id="文物宝库" tvg-name="文物宝库高清" tvg-logo="http://10.0.0.111:3000/hansyou/付费-cq-189/raw/branch/main/tv-logo/文物宝库.png" group-title="付费及其他",文物宝库高清
+http://10.0.0.1:11111/rtp/235.254.198.132:7980
+#EXTINF:-1,tvg-id="茶频道" tvg-name="茶频道高清" tvg-logo="http://10.0.0.111:3000/hansyou/付费-cq-189/raw/branch/main/tv-logo/茶频道.png" group-title="付费及其他",茶频道高清
+http://10.0.0.1:11111/rtp/235.254.198.198:7980
+#EXTINF:-1,tvg-id="书画频道" tvg-name="书画" tvg-logo="http://10.0.0.111:3000/hansyou/付费-cq-189/raw/branch/main/tv-logo/书画频道.png" group-title="付费及其他",书画
+http://10.0.0.1:11111/rtp/235.254.198.199:7980
+#EXTINF:-1,tvg-id="梨园" tvg-name="梨园" tvg-logo="http://10.0.0.111:3000/hansyou/付费-cq-189/raw/branch/main/tv-logo/梨园.png" group-title="付费及其他",梨园
+http://10.0.0.1:11111/rtp/235.254.198.163:7980
+#EXTINF:-1,tvg-id="CHC家庭电影" tvg-name="CHC家庭影院高清" tvg-logo="http://10.0.0.111:3000/hansyou/付费-cq-189/raw/branch/main/tv-logo/CHC家庭电影.png" group-title="付费及其他",CHC家庭影院高清
+http://10.0.0.1:11111/rtp/235.254.198.246:7980
+#EXTINF:-1,tvg-id="CHC动作电影" tvg-name="CHC动作电影高清" tvg-logo="http://10.0.0.111:3000/hansyou/付费-cq-189/raw/branch/main/tv-logo/CHC动作电影.png" group-title="付费及其他",CHC动作电影高清
+http://10.0.0.1:11111/rtp/235.254.198.247:7980
+#EXTINF:-1,tvg-id="CHC影迷电影" tvg-name="CHC影迷电影高清" tvg-logo="http://10.0.0.111:3000/hansyou/付费-cq-189/raw/branch/main/tv-logo/CHC影迷电影.png" group-title="付费及其他",CHC影迷电影高清
+http://10.0.0.1:11111/rtp/235.254.198.248:7980
+#EXTINF:-1,tvg-id="" tvg-name="精彩影视高清" tvg-logo="" group-title="付费及其他",精彩影视高清
+http://10.0.0.1:11111/rtp/235.254.198.250:7980
+#EXTINF:-1,tvg-id="求索记录" tvg-name="求索高清" tvg-logo="http://10.0.0.111:3000/hansyou/付费-cq-189/raw/branch/main/tv-logo/求索记录.png" group-title="付费及其他",求索高清
+http://10.0.0.1:11111/rtp/235.254.198.251:7980
+#EXTINF:-1,tvg-id="中国教育4台" tvg-name="CETV4高清" tvg-logo="http://10.0.0.111:3000/hansyou/付费-cq-189/raw/branch/main/tv-logo/中国教育4台.png" group-title="付费及其他",CETV4高清
+http://10.0.0.1:11111/rtp/235.254.196.113:7980
+#EXTINF:-1,tvg-id="中国教育1台" tvg-name="CETV1高清" tvg-logo="http://10.0.0.111:3000/hansyou/付费-cq-189/raw/branch/main/tv-logo/中国教育1台.png" group-title="付费及其他",CETV1高清
+http://10.0.0.1:11111/rtp/235.254.198.196:7980
+#EXTINF:-1,tvg-id="欢笑剧场" tvg-name="欢笑剧场HD" tvg-logo="http://10.0.0.111:3000/hansyou/付费-cq-189/raw/branch/main/tv-logo/欢笑剧场.png" group-title="付费及其他",欢笑剧场HD
+http://10.0.0.1:11111/rtp/235.254.196.150:7980
+#EXTINF:-1,tvg-id="都市剧场" tvg-name="都市剧场HD" tvg-logo="http://10.0.0.111:3000/hansyou/付费-cq-189/raw/branch/main/tv-logo/都市剧场.png" group-title="付费及其他",都市剧场HD
+http://10.0.0.1:11111/rtp/235.254.196.151:7980
+#EXTINF:-1,tvg-id="动漫秀场" tvg-name="动漫秀场HD" tvg-logo="http://10.0.0.111:3000/hansyou/付费-cq-189/raw/branch/main/tv-logo/动漫秀场.png" group-title="付费及其他",动漫秀场HD
+http://10.0.0.1:11111/rtp/235.254.196.152:7980
+#EXTINF:-1,tvg-id="" tvg-name="乐游HD" tvg-logo="" group-title="付费及其他",乐游HD
+http://10.0.0.1:11111/rtp/235.254.196.153:7980
+#EXTINF:-1,tvg-id="法治天地" tvg-name="法治天地HD" tvg-logo="http://10.0.0.111:3000/hansyou/付费-cq-189/raw/branch/main/tv-logo/法治天地.png" group-title="付费及其他",法治天地HD
+http://10.0.0.1:11111/rtp/235.254.196.154:7980
+#EXTINF:-1,tvg-id="金色" tvg-name="金色频道HD" tvg-logo="http://10.0.0.111:3000/hansyou/付费-cq-189/raw/branch/main/tv-logo/金色.png" group-title="付费及其他",金色频道HD
+http://10.0.0.1:11111/rtp/235.254.196.157:7980
+#EXTINF:-1,tvg-id="东方财经" tvg-name="东方财经HD" tvg-logo="http://10.0.0.111:3000/hansyou/付费-cq-189/raw/branch/main/tv-logo/东方财经.png" group-title="付费及其他",东方财经HD
+http://10.0.0.1:11111/rtp/235.254.198.103:7980
+#EXTINF:-1,tvg-id="游戏风云" tvg-name="游戏风云HD" tvg-logo="http://10.0.0.111:3000/hansyou/付费-cq-189/raw/branch/main/tv-logo/游戏风云.png" group-title="付费及其他",游戏风云HD
+http://10.0.0.1:11111/rtp/235.254.196.159:7980
+#EXTINF:-1,tvg-id="生活时尚" tvg-name="生活时尚HD" tvg-logo="http://10.0.0.111:3000/hansyou/付费-cq-189/raw/branch/main/tv-logo/生活时尚.png" group-title="付费及其他",生活时尚HD
+http://10.0.0.1:11111/rtp/235.254.196.160:7980
+#EXTINF:-1,tvg-id="风云音乐" tvg-name="风云音乐HD" tvg-logo="http://10.0.0.111:3000/hansyou/付费-cq-189/raw/branch/main/tv-logo/风云音乐.png" group-title="付费及其他",风云音乐HD
+http://10.0.0.1:11111/rtp/235.254.196.108:7980
+#EXTINF:-1,tvg-id="第一剧场" tvg-name="第一剧场HD" tvg-logo="http://10.0.0.111:3000/hansyou/付费-cq-189/raw/branch/main/tv-logo/第一剧场.png" group-title="付费及其他",第一剧场HD
+http://10.0.0.1:11111/rtp/235.254.196.107:7980
+#EXTINF:-1,tvg-id="世界地理" tvg-name="世界地理HD" tvg-logo="http://10.0.0.111:3000/hansyou/付费-cq-189/raw/branch/main/tv-logo/世界地理.png" group-title="付费及其他",世界地理HD
+http://10.0.0.1:11111/rtp/235.254.196.103:7980
+#EXTINF:-1,tvg-id="女性时尚" tvg-name="女性时尚HD" tvg-logo="http://10.0.0.111:3000/hansyou/付费-cq-189/raw/branch/main/tv-logo/女性时尚.png" group-title="付费及其他",女性时尚HD
+http://10.0.0.1:11111/rtp/235.254.196.104:7980
+#EXTINF:-1,tvg-id="风云剧场" tvg-name="风云剧场HD" tvg-logo="http://10.0.0.111:3000/hansyou/付费-cq-189/raw/branch/main/tv-logo/风云剧场.png" group-title="付费及其他",风云剧场HD
+http://10.0.0.1:11111/rtp/235.254.196.106:7980
+#EXTINF:-1,tvg-id="风云足球" tvg-name="风云足球HD" tvg-logo="http://10.0.0.111:3000/hansyou/付费-cq-189/raw/branch/main/tv-logo/风云足球.png" group-title="付费及其他",风云足球HD
+http://10.0.0.1:11111/rtp/235.254.196.99:7980
+#EXTINF:-1,tvg-id="怀旧剧场" tvg-name="怀旧剧场HD" tvg-logo="http://10.0.0.111:3000/hansyou/付费-cq-189/raw/branch/main/tv-logo/怀旧剧场.png" group-title="付费及其他",怀旧剧场HD
+http://10.0.0.1:11111/rtp/235.254.196.105:7980
+#EXTINF:-1,tvg-id="兵器科技" tvg-name="兵器科技HD" tvg-logo="http://10.0.0.111:3000/hansyou/付费-cq-189/raw/branch/main/tv-logo/兵器科技.png" group-title="付费及其他",兵器科技HD
+http://10.0.0.1:11111/rtp/235.254.196.98:7980
+#EXTINF:-1,tvg-id="央视台球" tvg-name="央视台球HD" tvg-logo="http://10.0.0.111:3000/hansyou/付费-cq-189/raw/branch/main/tv-logo/央视台球.png" group-title="付费及其他",央视台球HD
+http://10.0.0.1:11111/rtp/235.254.196.102:7980
+#EXTINF:-1,tvg-id="" tvg-name="电视指南HD" tvg-logo="" group-title="付费及其他",电视指南HD
+http://10.0.0.1:11111/rtp/235.254.196.97:7980
+#EXTINF:-1,tvg-id="高尔夫网球" tvg-name="高尔夫网球HD" tvg-logo="http://10.0.0.111:3000/hansyou/付费-cq-189/raw/branch/main/tv-logo/高尔夫网球.png" group-title="付费及其他",高尔夫网球HD
+http://10.0.0.1:11111/rtp/235.254.196.100:7980
+#EXTINF:-1,tvg-id="央视精品" tvg-name="央视文化精品HD" tvg-logo="http://10.0.0.111:3000/hansyou/付费-cq-189/raw/branch/main/tv-logo/央视精品.png" group-title="付费及其他",央视文化精品HD
+http://10.0.0.1:11111/rtp/235.254.196.109:7980
+#EXTINF:-1,tvg-id="早期教育" tvg-name="早期教育HD" tvg-logo="http://10.0.0.111:3000/hansyou/付费-cq-189/raw/branch/main/tv-logo/早期教育.png" group-title="付费及其他",早期教育HD
+http://10.0.0.1:11111/rtp/235.254.196.112:7980
+#EXTINF:-1,tvg-id="" tvg-name="卫生健康HD" tvg-logo="" group-title="付费及其他",卫生健康HD
+http://10.0.0.1:11111/rtp/235.254.196.146:7980
+#EXTINF:-1,tvg-id="" tvg-name="城市剧场测试" tvg-logo="" group-title="付费及其他",城市剧场测试
+http://10.0.0.1:11111/rtp/235.254.198.74:1572
+#EXTINF:-1,tvg-id="" tvg-name="精彩导视" tvg-logo="" group-title="付费及其他",精彩导视
+http://10.0.0.1:11111/rtp/235.254.196.101:1162
+#EXTINF:-1,tvg-id="" tvg-name="优优宝贝高清" tvg-logo="" group-title="付费及其他",优优宝贝高清
+http://10.0.0.1:11111/rtp/235.254.196.137:7980
+#EXTINF:-1,tvg-id="" tvg-name="重广融媒" tvg-logo="" group-title="付费及其他",重广融媒
+http://10.0.0.1:11111/rtp/235.254.196.218:1146
+#EXTINF:-1,tvg-id="" tvg-name="少儿动画" tvg-logo="" group-title="付费及其他",少儿动画
+http://10.0.0.1:11111/rtp/235.254.198.116:1740
+#EXTINF:-1,tvg-id="" tvg-name="魅力时尚" tvg-logo="" group-title="付费及其他",魅力时尚
+http://10.0.0.1:11111/rtp/235.254.198.115:1736
